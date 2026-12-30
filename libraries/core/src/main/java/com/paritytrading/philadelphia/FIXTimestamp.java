@@ -26,6 +26,8 @@ import java.util.TimeZone;
  */
 public class FIXTimestamp {
 
+    private static final TimeZone UTC = TimeZone.getTimeZone("UTC");
+
     private final Calendar calendar;
 
     private int year;
@@ -56,7 +58,7 @@ public class FIXTimestamp {
      * @param milli the millisecond, from 0 to 999
      */
     public FIXTimestamp(int year, int month, int day, int hour, int minute, int second, int milli) {
-        this.calendar = new GregorianCalendar(TimeZone.getTimeZone("UTC"));
+        this.calendar = new GregorianCalendar(UTC);
 
         this.year = year;
         this.month = month;
