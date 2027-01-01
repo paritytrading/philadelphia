@@ -1,5 +1,5 @@
 /*
- * Copyright 2020 Philadelphia authors
+ * Copyright 2027 Philadelphia authors
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -134,20 +134,20 @@ public class FIXLatestMsgTypes {
     public static final String MarketDefinitionRequest                 = "BT";
     public static final String MarketDefinition                        = "BU";
     public static final String MarketDefinitionUpdateReport            = "BV";
-    public static final String UserNotification                        = "CB";
-    public static final String OrderMassActionReport                   = "BZ";
-    public static final String OrderMassActionRequest                  = "CA";
     public static final String ApplicationMessageRequest               = "BW";
     public static final String ApplicationMessageRequestAck            = "BX";
     public static final String ApplicationMessageReport                = "BY";
+    public static final String OrderMassActionReport                   = "BZ";
+    public static final String OrderMassActionRequest                  = "CA";
+    public static final String UserNotification                        = "CB";
     public static final String StreamAssignmentRequest                 = "CC";
     public static final String StreamAssignmentReport                  = "CD";
     public static final String StreamAssignmentReportACK               = "CE";
+    public static final String PartyDetailsListRequest                 = "CF";
+    public static final String PartyDetailsListReport                  = "CG";
     public static final String MarginRequirementInquiry                = "CH";
     public static final String MarginRequirementInquiryAck             = "CI";
     public static final String MarginRequirementReport                 = "CJ";
-    public static final String PartyDetailsListRequest                 = "CF";
-    public static final String PartyDetailsListReport                  = "CG";
     public static final String PartyDetailsListUpdateReport            = "CK";
     public static final String PartyRiskLimitsRequest                  = "CL";
     public static final String PartyRiskLimitsReport                   = "CM";
@@ -191,6 +191,27 @@ public class FIXLatestMsgTypes {
     public static final String PayManagementReportAck                  = "EB";
     public static final String PayManagementRequest                    = "DY";
     public static final String PayManagementRequestAck                 = "DZ";
+    public static final String SettlementStatusRequest                 = "EC";
+    public static final String SettlementStatusRequestAck              = "ED";
+    public static final String SettlementStatusReport                  = "EE";
+    public static final String SettlementStatusReportAck               = "EF";
+    public static final String SecurityRiskMetricsReport               = "EG";
+    public static final String AlgoCertificateRequest                  = "EH";
+    public static final String AlgoCertificateRequestAck               = "EI";
+    public static final String AlgoCertificateReport                   = "EJ";
+    public static final String AlgoCertificateReportAck                = "EK";
+    public static final String TestSuiteDefinitionRequest              = "EL";
+    public static final String TestSuiteDefinitionRequestAck           = "EM";
+    public static final String TestActionRequest                       = "EN";
+    public static final String TestActionRequestAck                    = "EO";
+    public static final String TestActionReport                        = "EP";
+    public static final String MarketDataAck                           = "EQ";
+    public static final String SecurityStatusAck                       = "ER";
+    public static final String TradingSessionStatusAck                 = "ES";
+    public static final String ParameterSetRequest                     = "ET";
+    public static final String ParameterSetRequestAck                  = "EU";
+    public static final String ParameterSetReport                      = "EV";
+    public static final String ParameterSetReportAck                   = "EW";
 
     private FIXLatestMsgTypes() {
     }

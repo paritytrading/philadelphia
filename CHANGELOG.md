@@ -4,6 +4,8 @@
 
 See the [upgrade instructions](UPGRADE-2.1.0.md).
 
+- Update FIX Latest support to EP315 (Jussi Virtanen)
+
 - Improve `FIXValue#asInt()` (Jussi Virtanen)
 
   Previously the method returned zero if the value consisted of zero bytes or
@@ -19,8 +21,6 @@ See the [upgrade instructions](UPGRADE-2.1.0.md).
   number of fields a message container can hold. A message container starts at
   its initial message capacity and grows when necessary until it reaches its
   maximum message capacity.
-
-- Update FIX Latest support to EP276 (Jussi Virtanen)
 
 - Specify Java module names (Jussi Virtanen)
 
