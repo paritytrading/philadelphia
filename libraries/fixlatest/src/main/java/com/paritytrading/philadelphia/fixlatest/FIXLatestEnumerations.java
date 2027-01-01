@@ -1,5 +1,5 @@
 /*
- * Copyright 2023 Philadelphia authors
+ * Copyright 2027 Philadelphia authors
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -395,6 +395,7 @@ public class FIXLatestEnumerations {
         public static final char CounterOrderSelection      = 'Q';
         public static final char StopOnBidOrOffer           = 'R';
         public static final char StopLimitOnBidOrOffer      = 'S';
+        public static final char MarketWithinPriceBand      = 'T';
 
         private OrdTypeValues() {
         }
@@ -510,6 +511,7 @@ public class FIXLatestEnumerations {
      *   <li>UnderlyingSymbolSfx(312)</li>
      *   <li>LegSymbolSfx(601)</li>
      *   <li>DerivativeSymbolSfx(1215)</li>
+     *   <li>InstrumentScopeSymbolSfx(1537)</li>
      * </ul>
      */
     public static class SymbolSfxValues {
@@ -527,13 +529,10 @@ public class FIXLatestEnumerations {
      */
     public static class AllocTransTypeValues {
 
-        public static final char New                          = '0';
-        public static final char Replace                      = '1';
-        public static final char Cancel                       = '2';
-        public static final char Preliminary                  = '3';
-        public static final char Calculated                   = '4';
-        public static final char CalculatedWithoutPreliminary = '5';
-        public static final char Reversal                     = '6';
+        public static final char New      = '0';
+        public static final char Replace  = '1';
+        public static final char Cancel   = '2';
+        public static final char Reversal = '6';
 
         private AllocTransTypeValues() {
         }
@@ -740,6 +739,11 @@ public class FIXLatestEnumerations {
         public static final int ExceededMaxNotionalOrderAmt           = 27;
         public static final int ExceededDV01PV01Limit                 = 28;
         public static final int ExceededCS01Limit                     = 29;
+        public static final int LastLook                              = 30;
+        public static final int LastLookLatency                       = 31;
+        public static final int UnavailablePriceLiquidity             = 32;
+        public static final int InvalidMissingEntitlements            = 33;
+        public static final int MinMaxSizeExceeded                    = 34;
         public static final int Other                                 = 99;
 
         private OrdRejReasonValues() {
@@ -1330,7 +1334,7 @@ public class FIXLatestEnumerations {
         public static final String AONIA                = "AONIA";
         public static final String AONIAR               = "AONIA-R";
         public static final String BKBM                 = "BKBM";
-        public static final String CD19D                = "CD91D";
+        public static final String CD91D                = "CD91D";
         public static final String CORRA                = "CORRA";
         public static final String DIRRTN               = "DIRR-TN";
         public static final String EIBOR                = "EIBOR";
@@ -1349,6 +1353,7 @@ public class FIXLatestEnumerations {
         public static final String TIIE                 = "TIIE";
         public static final String THBFIX               = "THBFIX";
         public static final String TONAR                = "TONAR";
+        public static final String OBFR                 = "OBFR";
 
         private BenchmarkCurveNameValues() {
         }
@@ -1588,6 +1593,7 @@ public class FIXLatestEnumerations {
         public static final char MarketOffer                                = 'c';
         public static final char ShortSaleMinPrice                          = 'd';
         public static final char PreviousClosingPrice                       = 'e';
+        public static final char CorporateActionReferencePrice              = 'f';
         public static final char ThresholdLimitPriceBanding                 = 'g';
         public static final char DailyFinancingValue                        = 'h';
         public static final char AccruedFinancingValue                      = 'i';
@@ -1751,7 +1757,6 @@ public class FIXLatestEnumerations {
         public static final String ComboETH                            = "AI";
         public static final String OfficialClosingPrice                = "AJ";
         public static final String PriorReferencePrice                 = "AK";
-        public static final String Cancel                              = "0";
         public static final String StoppedSoldLast                     = "AL";
         public static final String StoppedOutOfSequence                = "AM";
         public static final String OfficialClosingPriceDup             = "AN";
@@ -1772,6 +1777,7 @@ public class FIXLatestEnumerations {
         public static final String TradedBeforeIssueDate               = "BC";
         public static final String PreviousClosingPrice                = "BD";
         public static final String NationalBestBidOffer                = "BE";
+        public static final String Cancel                              = "0";
         public static final String ImpliedTrade                        = "1";
         public static final String MarketplaceEnteredTrade             = "2";
         public static final String MultiAssetClassMultilegTrade        = "3";
@@ -1989,6 +1995,9 @@ public class FIXLatestEnumerations {
         public static final int ExceededMaxNotionalOrderAmt                = 19;
         public static final int ExceededDV01PV01Limit                      = 20;
         public static final int ExceededCS01Limit                          = 21;
+        public static final int UnavailablePriceLiquidity                  = 22;
+        public static final int InvalidMissingEntitlements                 = 23;
+        public static final int UnknownAccounts                            = 24;
         public static final int Other                                      = 99;
 
         private QuoteRejectReasonValues() {
@@ -2051,12 +2060,10 @@ public class FIXLatestEnumerations {
      */
     public static class SecurityResponseTypeValues {
 
-        public static final int AcceptAsIs                            = 1;
-        public static final int AcceptWithRevisions                   = 2;
-        public static final int ListOfSecurityTypesReturnedPerRequest = 3;
-        public static final int ListOfSecuritiesReturnedPerRequest    = 4;
-        public static final int RejectSecurityProposal                = 5;
-        public static final int CannotMatchSelectionCriteria          = 6;
+        public static final int AcceptAsIs                   = 1;
+        public static final int AcceptWithRevisions          = 2;
+        public static final int RejectSecurityProposal       = 5;
+        public static final int CannotMatchSelectionCriteria = 6;
 
         private SecurityResponseTypeValues() {
         }
@@ -2076,7 +2083,7 @@ public class FIXLatestEnumerations {
 
         public static final int OpeningDelay               = 1;
         public static final int TradingHalt                = 2;
-        public static final int Resume                     = 3;
+        public static final int Resumed                    = 3;
         public static final int NoOpen                     = 4;
         public static final int PriceIndication            = 5;
         public static final int TradingRangeIndication     = 6;
@@ -2100,6 +2107,9 @@ public class FIXLatestEnumerations {
         public static final int Cross                      = 25;
         public static final int PostClose                  = 26;
         public static final int NoCancel                   = 27;
+        public static final int Outage                     = 28;
+        public static final int PartialOutage              = 29;
+        public static final int Delayed                    = 30;
 
         private SecurityTradingStatusValues() {
         }
@@ -2123,6 +2133,7 @@ public class FIXLatestEnumerations {
         public static final int AdditionalInformation = 3;
         public static final int NewsPending           = 4;
         public static final int EquipmentChangeover   = 5;
+        public static final int Outage                = 6;
 
         private HaltReasonValues() {
         }
@@ -2145,6 +2156,11 @@ public class FIXLatestEnumerations {
 
     /**
      * Values for TradingSessionID(336).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>TriggerTradingSessionID(1113)</li>
+     * </ul>
      */
     public static class TradingSessionIDValues {
 
@@ -2202,6 +2218,9 @@ public class FIXLatestEnumerations {
         public static final int PreOpen         = 4;
         public static final int PreClose        = 5;
         public static final int RequestRejected = 6;
+        public static final int Outage          = 7;
+        public static final int PartialOutage   = 8;
+        public static final int Delayed         = 9;
 
         private TradSesStatusValues() {
         }
@@ -2274,6 +2293,10 @@ public class FIXLatestEnumerations {
         public static final int AssignTimePriority              = 14;
         public static final int CancelledForTradePriceViolation = 15;
         public static final int CancelledForCrossImbalance      = 16;
+        public static final int CxldSMP                         = 17;
+        public static final int CxldSMPAggressive               = 18;
+        public static final int CxldSMPPassive                  = 19;
+        public static final int CxldSMPAggressivePassive        = 20;
         public static final int Other                           = 99;
 
         private ExecRestatementReasonValues() {
@@ -2468,6 +2491,7 @@ public class FIXLatestEnumerations {
      *   <li>LegPriceType(686)</li>
      *   <li>YieldRedemptionPriceType(698)</li>
      *   <li>PosAmtPriceType(2877)</li>
+     *   <li>TestOrderPriceType(3088)</li>
      *   <li>PaymentPriceType(40919)</li>
      * </ul>
      */
@@ -2638,36 +2662,37 @@ public class FIXLatestEnumerations {
      */
     public static class PartyIDSourceValues {
 
-        public static final char UKNationalInsuranceOrPensionNumber = '6';
-        public static final char KoreanInvestorID                   = '1';
-        public static final char ISITCAcronym                       = 'I';
-        public static final char BIC                                = 'B';
-        public static final char USSocialSecurityNumber             = '7';
-        public static final char TaiwaneseForeignInvestorID         = '2';
-        public static final char GeneralIdentifier                  = 'C';
-        public static final char USEmployerOrTaxIDNumber            = '8';
-        public static final char TaiwaneseTradingAcct               = '3';
-        public static final char Proprietary                        = 'D';
-        public static final char AustralianBusinessNumber           = '9';
-        public static final char MalaysianCentralDepository         = '4';
-        public static final char ISOCountryCode                     = 'E';
-        public static final char AustralianTaxFileNumber            = 'A';
-        public static final char ChineseInvestorID                  = '5';
-        public static final char SettlementEntityLocation           = 'F';
-        public static final char TaxID                              = 'J';
-        public static final char MIC                                = 'G';
-        public static final char CSDParticipant                     = 'H';
-        public static final char AustralianCompanyNumber            = 'K';
-        public static final char AustralianRegisteredBodyNumber     = 'L';
-        public static final char CFTCReportingFirmIdentifier        = 'M';
-        public static final char LegalEntityIdentifier              = 'N';
-        public static final char InterimIdentifier                  = 'O';
-        public static final char ShortCodeIdentifier                = 'P';
-        public static final char NationalIDNaturalPerson            = 'Q';
-        public static final char IndiaPermanentAccountNumber        = 'R';
-        public static final char FDID                               = 'S';
-        public static final char SPSAID                             = 'T';
-        public static final char MasterSPSAID                       = 'U';
+        public static final char UKNationalInsuranceOrPensionNumber  = '6';
+        public static final char KoreanInvestorID                    = '1';
+        public static final char ISITCAcronym                        = 'I';
+        public static final char BIC                                 = 'B';
+        public static final char USSocialSecurityNumber              = '7';
+        public static final char TaiwaneseForeignInvestorID          = '2';
+        public static final char GeneralIdentifier                   = 'C';
+        public static final char USEmployerOrTaxIDNumber             = '8';
+        public static final char TaiwaneseTradingAcct                = '3';
+        public static final char Proprietary                         = 'D';
+        public static final char AustralianBusinessNumber            = '9';
+        public static final char MalaysianCentralDepository          = '4';
+        public static final char ISOCountryCode                      = 'E';
+        public static final char AustralianTaxFileNumber             = 'A';
+        public static final char ChineseInvestorID                   = '5';
+        public static final char SettlementEntityLocation            = 'F';
+        public static final char TaxID                               = 'J';
+        public static final char MIC                                 = 'G';
+        public static final char CSDParticipant                      = 'H';
+        public static final char AustralianCompanyNumber             = 'K';
+        public static final char AustralianRegisteredBodyNumber      = 'L';
+        public static final char CFTCReportingFirmIdentifier         = 'M';
+        public static final char LegalEntityIdentifier               = 'N';
+        public static final char InterimIdentifier                   = 'O';
+        public static final char ShortCodeIdentifier                 = 'P';
+        public static final char NationalIDNaturalPerson             = 'Q';
+        public static final char IndiaPermanentAccountNumber         = 'R';
+        public static final char FDID                                = 'S';
+        public static final char SPSAID                              = 'T';
+        public static final char MasterSPSAID                        = 'U';
+        public static final char KoreaShortSellingRegistrationNumber = 'V';
 
         private PartyIDSourceValues() {
         }
@@ -2829,6 +2854,11 @@ public class FIXLatestEnumerations {
         public static final int Issuer                             = 125;
         public static final int ContraCustomerAccount              = 126;
         public static final int ContraInvestmentDecisionMaker      = 127;
+        public static final int AuthorizingPerson                  = 128;
+        public static final int PrimaryPlaceOfListing              = 129;
+        public static final int SecondaryPlaceOfListing            = 130;
+        public static final int Algorithm                          = 131;
+        public static final int Underwriter                        = 132;
 
         private PartyRoleValues() {
         }
@@ -3327,6 +3357,11 @@ public class FIXLatestEnumerations {
 
     /**
      * Values for QuoteType(537).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>MDQuoteType(1070)</li>
+     * </ul>
      */
     public static class QuoteTypeValues {
 
@@ -3682,6 +3717,11 @@ public class FIXLatestEnumerations {
 
     /**
      * Values for TradingSessionSubID(625).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>TriggerTradingSessionSubID(1114)</li>
+     * </ul>
      */
     public static class TradingSessionSubIDValues {
 
@@ -3698,6 +3738,8 @@ public class FIXLatestEnumerations {
         public static final String PrivateAuction             = "11";
         public static final String PublicAuction              = "12";
         public static final String GroupAuction               = "13";
+        public static final String OrderInitiatedAuction      = "14";
+        public static final String Other                      = "99";
 
         private TradingSessionSubIDValues() {
         }
@@ -3709,32 +3751,29 @@ public class FIXLatestEnumerations {
      */
     public static class AllocTypeValues {
 
-        public static final int Calculated                           = 1;
-        public static final int Preliminary                          = 2;
-        public static final int SellsideCalculatedUsingPreliminary   = 3;
-        public static final int SellsideCalculatedWithoutPreliminary = 4;
-        public static final int ReadyToBook                          = 5;
-        public static final int BuysideReadyToBook                   = 6;
-        public static final int WarehouseInstruction                 = 7;
-        public static final int RequestToIntermediary                = 8;
-        public static final int Accept                               = 9;
-        public static final int Reject                               = 10;
-        public static final int AcceptPending                        = 11;
-        public static final int IncompleteGroup                      = 12;
-        public static final int CompleteGroup                        = 13;
-        public static final int ReversalPending                      = 14;
-        public static final int ReopenGroup                          = 15;
-        public static final int CancelGroup                          = 16;
-        public static final int Giveup                               = 17;
-        public static final int Takeup                               = 18;
-        public static final int RefuseTakeup                         = 19;
-        public static final int InitiateReversal                     = 20;
-        public static final int Reverse                              = 21;
-        public static final int RefuseReversal                       = 22;
-        public static final int SubAllocationGiveup                  = 23;
-        public static final int ApproveGiveup                        = 24;
-        public static final int ApproveTakeup                        = 25;
-        public static final int NotionalValueAveragePxGroupAlloc     = 26;
+        public static final int Calculated                       = 1;
+        public static final int Preliminary                      = 2;
+        public static final int ReadyToBook                      = 5;
+        public static final int WarehouseInstruction             = 7;
+        public static final int RequestToIntermediary            = 8;
+        public static final int Accept                           = 9;
+        public static final int Reject                           = 10;
+        public static final int AcceptPending                    = 11;
+        public static final int IncompleteGroup                  = 12;
+        public static final int CompleteGroup                    = 13;
+        public static final int ReversalPending                  = 14;
+        public static final int ReopenGroup                      = 15;
+        public static final int CancelGroup                      = 16;
+        public static final int Giveup                           = 17;
+        public static final int Takeup                           = 18;
+        public static final int RefuseTakeup                     = 19;
+        public static final int InitiateReversal                 = 20;
+        public static final int Reverse                          = 21;
+        public static final int RefuseReversal                   = 22;
+        public static final int SubAllocationGiveup              = 23;
+        public static final int ApproveGiveup                    = 24;
+        public static final int ApproveTakeup                    = 25;
+        public static final int NotionalValueAveragePxGroupAlloc = 26;
 
         private AllocTypeValues() {
         }
@@ -3799,6 +3838,10 @@ public class FIXLatestEnumerations {
         public static final int ExceededMaxNotionalOrderAmt = 13;
         public static final int ExceededDV01PV01Limit       = 14;
         public static final int ExceededCS01Limit           = 15;
+        public static final int UnavailablePriceLiquidity   = 16;
+        public static final int UnmetRegulatoryRequirement  = 17;
+        public static final int UnknownAccounts             = 18;
+        public static final int InvalidMissingEntitlements  = 19;
         public static final int Other                       = 99;
 
         private QuoteRequestRejectReasonValues() {
@@ -4352,6 +4395,7 @@ public class FIXLatestEnumerations {
      * <p>The following fields also use these values:</p>
      * <ul>
      *   <li>SideTrdRegTimestampType(1013)</li>
+     *   <li>AllocTrdRegTimestampType(3010)</li>
      * </ul>
      */
     public static class TrdRegTimestampTypeValues {
@@ -4389,7 +4433,9 @@ public class FIXLatestEnumerations {
         public static final int OrderRoutingTime           = 31;
         public static final int TradeCancellationTime      = 32;
         public static final int TradeModificationTime      = 33;
-        public static final int ReferenceTimeForNBBO       = 34;
+        public static final int ReferenceTimeForBBO        = 34;
+        public static final int Affirmed                   = 35;
+        public static final int UpdateTime                 = 36;
 
         private TrdRegTimestampTypeValues() {
         }
@@ -4694,6 +4740,10 @@ public class FIXLatestEnumerations {
         public static final int SubSectorClassification             = 85;
         public static final int PartySide                           = 86;
         public static final int LegalRegistrationCountry            = 87;
+        public static final int AlgorithmVersion                    = 88;
+        public static final int CertificateRegistrationStatus       = 89;
+        public static final int ApprovalStatus                      = 90;
+        public static final int CustomerTypeIndicatorCode           = 91;
 
         private PartySubIDTypeValues() {
         }
@@ -4752,6 +4802,7 @@ public class FIXLatestEnumerations {
      *
      * <p>The following fields also use these values:</p>
      * <ul>
+     *   <li>SideAvgPxIndicator(1853)</li>
      *   <li>AllocAvgPxIndicator(2769)</li>
      * </ul>
      */
@@ -4807,6 +4858,7 @@ public class FIXLatestEnumerations {
      * <ul>
      *   <li>SecondaryTrdType(855)</li>
      *   <li>TertiaryTrdType(2896)</li>
+     *   <li>TradeType(3006)</li>
      * </ul>
      */
     public static class TrdTypeValues {
@@ -4877,6 +4929,9 @@ public class FIXLatestEnumerations {
         public static final int Benchmark                        = 64;
         public static final int PackageTrade                     = 65;
         public static final int RollTrade                        = 66;
+        public static final int ClosingPriceTrade                = 67;
+        public static final int InterFundTransferTrade           = 68;
+        public static final int NetAssetValueCalculatedTrade     = 69;
 
         private TrdTypeValues() {
         }
@@ -4889,6 +4944,7 @@ public class FIXLatestEnumerations {
      * <p>The following fields also use these values:</p>
      * <ul>
      *   <li>SideTrdSubType(1008)</li>
+     *   <li>TradeSubType(3007)</li>
      * </ul>
      */
     public static class TrdSubTypeValues {
@@ -5128,6 +5184,8 @@ public class FIXLatestEnumerations {
         public static final int TriggeredMarketOrder                     = 7;
         public static final int RemovedLiquidityAfterFirmOrderCommitment = 8;
         public static final int AuctionExecutionAfterFirmOrderCommitment = 9;
+        public static final int Unknown                                  = 10;
+        public static final int Other                                    = 11;
 
         private LastLiquidityIndValues() {
         }
@@ -5252,6 +5310,8 @@ public class FIXLatestEnumerations {
         public static final int FirstExerciseDate       = 25;
         public static final int RedemptionDate          = 26;
         public static final int TrdCntntnEfctvDt        = 27;
+        public static final int FrontMonth              = 28;
+        public static final int LeadMonth               = 29;
         public static final int Other                   = 99;
 
         private EventTypeValues() {
@@ -5311,6 +5371,8 @@ public class FIXLatestEnumerations {
         public static final int AdmittedToTradingOnTradingVenue        = 39;
         public static final int AverageDailyNotionalAmount             = 40;
         public static final int AverageDailyNumberTrades               = 41;
+        public static final int PrimaryIssuance                        = 42;
+        public static final int SecondaryIssuance                      = 43;
         public static final int Text                                   = 99;
 
         private InstrAttribTypeValues() {
@@ -5663,6 +5725,15 @@ public class FIXLatestEnumerations {
 
     /**
      * Values for StrategyParameterType(959).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>TestStepParameterType(3047)</li>
+     *   <li>TestMeasureType(3055)</li>
+     *   <li>TestSuiteParameterType(3128)</li>
+     *   <li>TestScenarioParameterType(3132)</li>
+     *   <li>ParameterType(3160)</li>
+     * </ul>
      */
     public static class StrategyParameterTypeValues {
 
@@ -5748,9 +5819,12 @@ public class FIXLatestEnumerations {
      */
     public static class UnderlyingSettlementTypeValues {
 
-        public static final int TPlus1 = 2;
-        public static final int TPlus3 = 4;
-        public static final int TPlus4 = 5;
+        public static final int TPlus1  = 2;
+        public static final int TPlus3  = 4;
+        public static final int TPlus4  = 5;
+        public static final int SMinus0 = 10;
+        public static final int SMinus1 = 11;
+        public static final int SMinus2 = 12;
 
         private UnderlyingSettlementTypeValues() {
         }
@@ -5972,6 +6046,9 @@ public class FIXLatestEnumerations {
      *   <li>DerivativeTimeUnit(1271)</li>
      *   <li>RiskLimitVelocityUnit(2337)</li>
      *   <li>MDStatisticIntervalTypeUnit(2465)</li>
+     *   <li>MaturityFrequencyUnit(2982)</li>
+     *   <li>UnderlyingMaturityFrequencyUnit(2984)</li>
+     *   <li>LegMaturityFrequencyUnit(2986)</li>
      *   <li>StreamNotionalFrequencyUnit(41307)</li>
      *   <li>LegStreamNotionalFrequencyUnit(41704)</li>
      *   <li>UnderlyingStreamNotionalFrequencyUnit(42020)</li>
@@ -5979,14 +6056,16 @@ public class FIXLatestEnumerations {
      */
     public static class TimeUnitValues {
 
-        public static final String Hour    = "H";
-        public static final String Minute  = "Min";
-        public static final String Second  = "S";
-        public static final String Day     = "D";
-        public static final String Week    = "Wk";
-        public static final String Month   = "Mo";
-        public static final String Year    = "Yr";
-        public static final String Quarter = "Q";
+        public static final String Hour       = "H";
+        public static final String Minute     = "Min";
+        public static final String Second     = "S";
+        public static final String Day        = "D";
+        public static final String Week       = "Wk";
+        public static final String Month      = "Mo";
+        public static final String Year       = "Yr";
+        public static final String Quarter    = "Q";
+        public static final String EndOfMonth = "EOM";
+        public static final String Flexible   = "F";
 
         private TimeUnitValues() {
         }
@@ -6049,6 +6128,7 @@ public class FIXLatestEnumerations {
         public static final int QuoteNegotiation    = 6;
         public static final int VoiceNegotiation    = 7;
         public static final int HybridMarket        = 8;
+        public static final int OtherMarket         = 9;
 
         private MDOriginTypeValues() {
         }
@@ -6275,6 +6355,7 @@ public class FIXLatestEnumerations {
         public static final char Agent             = 'A';
         public static final char Principal         = 'P';
         public static final char RisklessPrincipal = 'R';
+        public static final char CrossAsPrincipal  = 'X';
 
         private DealingCapacityValues() {
         }
@@ -6297,22 +6378,6 @@ public class FIXLatestEnumerations {
         public static final char Random  = 'R';
 
         private InstrmtAssignmentMethodValues() {
-        }
-
-    }
-
-    /**
-     * Values for MDQuoteType(1070).
-     */
-    public static class MDQuoteTypeValues {
-
-        public static final int Indicative             = 0;
-        public static final int Tradeable              = 1;
-        public static final int RestrictedTradeable    = 2;
-        public static final int Counter                = 3;
-        public static final int IndicativeAndTradeable = 4;
-
-        private MDQuoteTypeValues() {
         }
 
     }
@@ -6699,15 +6764,17 @@ public class FIXLatestEnumerations {
      */
     public static class SecurityTradingEventValues {
 
-        public static final int OrderImbalance                = 1;
-        public static final int TradingResumes                = 2;
-        public static final int PriceVolatilityInterruption   = 3;
-        public static final int ChangeOfTradingSession        = 4;
-        public static final int ChangeOfTradingSubsession     = 5;
-        public static final int ChangeOfSecurityTradingStatus = 6;
-        public static final int ChangeOfBookType              = 7;
-        public static final int ChangeOfMarketDepth           = 8;
-        public static final int CorporateAction               = 9;
+        public static final int OrderImbalance                     = 1;
+        public static final int TradingResumes                     = 2;
+        public static final int PriceVolatilityInterruption        = 3;
+        public static final int ChangeOfTradingSession             = 4;
+        public static final int ChangeOfTradingSubsession          = 5;
+        public static final int ChangeOfSecurityTradingStatus      = 6;
+        public static final int ChangeOfBookType                   = 7;
+        public static final int ChangeOfMarketDepth                = 8;
+        public static final int CorporateAction                    = 9;
+        public static final int RestatementOfSecurityTradingStatus = 10;
+        public static final int OutageResolved                     = 11;
 
         private SecurityTradingEventValues() {
         }
@@ -6922,6 +6989,11 @@ public class FIXLatestEnumerations {
 
     /**
      * Values for ListUpdateAction(1324).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>ParameterValueUpdateAction(3170)</li>
+     * </ul>
      */
     public static class ListUpdateActionValues {
 
@@ -6986,10 +7058,13 @@ public class FIXLatestEnumerations {
      */
     public static class TradSesEventValues {
 
-        public static final int TradingResumes            = 0;
-        public static final int ChangeOfTradingSession    = 1;
-        public static final int ChangeOfTradingSubsession = 2;
-        public static final int ChangeOfTradingStatus     = 3;
+        public static final int TradingResumes                    = 0;
+        public static final int ChangeOfTradingSession            = 1;
+        public static final int ChangeOfTradingSubsession         = 2;
+        public static final int ChangeOfTradingStatus             = 3;
+        public static final int ChangeOfSessionTime               = 4;
+        public static final int RestatementOfTradingSessionStatus = 5;
+        public static final int OutageResolved                    = 6;
 
         private TradSesEventValues() {
         }
@@ -7202,6 +7277,9 @@ public class FIXLatestEnumerations {
      *   <li>MDStatisticValueUnit(2480)</li>
      *   <li>MarketDepthTimeIntervalUnit(2564)</li>
      *   <li>MDRecoveryTimeIntervalUnit(2566)</li>
+     *   <li>TestStepStartOffsetUnit(3041)</li>
+     *   <li>TestStepEndOffsetUnit(3044)</li>
+     *   <li>TestOrderOffsetUnit(3091)</li>
      * </ul>
      */
     public static class OrderDelayUnitValues {
@@ -7247,6 +7325,7 @@ public class FIXLatestEnumerations {
         public static final char QuoteNegotiation      = 'N';
         public static final char VoiceNegotiation      = 'V';
         public static final char HybridMarket          = 'H';
+        public static final char OtherMarket           = 'z';
 
         private VenueTypeValues() {
         }
@@ -7350,6 +7429,7 @@ public class FIXLatestEnumerations {
      *
      * <p>The following fields also use these values:</p>
      * <ul>
+     *   <li>LegRateSource(3117)</li>
      *   <li>LegPaymentStreamNonDeliverableSettlRateSource(40087)</li>
      *   <li>LegSettlRateFallbackRateSource(40366)</li>
      *   <li>PaymentStreamNonDeliverableSettlRateSource(40371)</li>
@@ -7385,6 +7465,7 @@ public class FIXLatestEnumerations {
      *
      * <p>The following fields also use these values:</p>
      * <ul>
+     *   <li>LegRateSourceType(3118)</li>
      *   <li>LegPaymentScheduleRateSourceType(40416)</li>
      *   <li>UnderlyingPaymentScheduleRateSourceType(40706)</li>
      *   <li>PaymentScheduleRateSourceType(40870)</li>
@@ -8247,6 +8328,7 @@ public class FIXLatestEnumerations {
         public static final int Agency                      = 0;
         public static final int Principal                   = 1;
         public static final int RisklessPrincipal           = 2;
+        public static final int ExchangeOrderSubmitter      = 30;
         public static final int GeneralClearingMember       = 3;
         public static final int IndividualClearingMember    = 4;
         public static final int PreferredMarketMaker        = 5;
@@ -9018,20 +9100,6 @@ public class FIXLatestEnumerations {
     }
 
     /**
-     * Values for SideAvgPxIndicator(1853).
-     */
-    public static class SideAvgPxIndicatorValues {
-
-        public static final int NoAvgPricing               = 0;
-        public static final int TradeIsPartAvgPriceGrp     = 1;
-        public static final int LastTradeIsPartAvgPriceGrp = 2;
-
-        private SideAvgPxIndicatorValues() {
-        }
-
-    }
-
-    /**
      * Values for RelatedTradeIDSource(1857).
      */
     public static class RelatedTradeIDSourceValues {
@@ -9068,9 +9136,9 @@ public class FIXLatestEnumerations {
      */
     public static class QuoteAckStatusValues {
 
-        public static final int ReceivedNotYetProcessed = 0;
-        public static final int Accepted                = 1;
-        public static final int Rejected                = 2;
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
 
         private QuoteAckStatusValues() {
         }
@@ -9222,9 +9290,9 @@ public class FIXLatestEnumerations {
      */
     public static class TradeMatchAckStatusValues {
 
-        public static final int ReceivedNotProcessed = 0;
-        public static final int Accepted             = 1;
-        public static final int Rejected             = 2;
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
 
         private TradeMatchAckStatusValues() {
         }
@@ -9307,6 +9375,7 @@ public class FIXLatestEnumerations {
         public static final int Related                           = 3;
         public static final int ClearedBlockTrade                 = 4;
         public static final int TradingVenueTransactionIdentifier = 5;
+        public static final int ReportTrackingNumber              = 6;
 
         private RegulatoryTradeIDTypeValues() {
         }
@@ -9402,41 +9471,41 @@ public class FIXLatestEnumerations {
      */
     public static class RegulatoryReportTypeValues {
 
-        public static final int RT                          = 0;
-        public static final int PET                         = 1;
-        public static final int Snapshot                    = 2;
-        public static final int Confirmation                = 3;
-        public static final int RTPET                       = 4;
-        public static final int PETConfirmation             = 5;
-        public static final int RTPETConfirmation           = 6;
-        public static final int PostTrade                   = 7;
-        public static final int Verification                = 8;
-        public static final int PstTrdEvnt                  = 9;
-        public static final int PstTrdEvntRTReportable      = 10;
-        public static final int LMTF                        = 11;
-        public static final int DATF                        = 12;
-        public static final int VOLO                        = 13;
-        public static final int FWAF                        = 14;
-        public static final int IDAF                        = 15;
-        public static final int VOLW                        = 16;
-        public static final int FULF                        = 17;
-        public static final int FULA                        = 18;
-        public static final int FULV                        = 19;
-        public static final int FULJ                        = 20;
-        public static final int COAF                        = 21;
-        public static final int Order                       = 22;
-        public static final int ChildOrder                  = 23;
-        public static final int OrderRoute                  = 24;
-        public static final int Trade                       = 25;
-        public static final int Quote                       = 26;
-        public static final int Supplement                  = 27;
-        public static final int NewTransaction              = 28;
-        public static final int TransactionCorrection       = 29;
-        public static final int TransactionModification     = 30;
-        public static final int CollateralUpdate            = 31;
-        public static final int MarginUpdate                = 32;
-        public static final int TransactionReportedInError  = 33;
-        public static final int TerminationEarlyTermination = 34;
+        public static final int RT                                       = 0;
+        public static final int PET                                      = 1;
+        public static final int Snapshot                                 = 2;
+        public static final int Confirmation                             = 3;
+        public static final int RTPET                                    = 4;
+        public static final int PETConfirmation                          = 5;
+        public static final int RTPETConfirmation                        = 6;
+        public static final int PostTrade                                = 7;
+        public static final int Verification                             = 8;
+        public static final int PstTrdEvnt                               = 9;
+        public static final int PstTrdEvntRTReportable                   = 10;
+        public static final int LimitedDetailsTrade                      = 11;
+        public static final int DailyAggregatedTrade                     = 12;
+        public static final int VolumeOmissionTrade                      = 13;
+        public static final int FourWeeksAggregationTrade                = 14;
+        public static final int IndefiniteAggregationTrade               = 15;
+        public static final int VolumeOmissionTradeEnrichment            = 16;
+        public static final int FullDetailsLimitedDetailsTrade           = 17;
+        public static final int FullDetailsDailyAggregatedTrade          = 18;
+        public static final int FullDetailsVolumeOmissionTrade           = 19;
+        public static final int FullDetailsFourWeeksAggregationTrade     = 20;
+        public static final int FullDetailsVolumeOmissionTradeEnrichment = 21;
+        public static final int Order                                    = 22;
+        public static final int ChildOrder                               = 23;
+        public static final int OrderRoute                               = 24;
+        public static final int Trade                                    = 25;
+        public static final int Quote                                    = 26;
+        public static final int Supplement                               = 27;
+        public static final int NewTransaction                           = 28;
+        public static final int TransactionCorrection                    = 29;
+        public static final int TransactionModification                  = 30;
+        public static final int CollateralUpdate                         = 31;
+        public static final int MarginUpdate                             = 32;
+        public static final int TransactionReportedInError               = 33;
+        public static final int TerminationEarlyTermination              = 34;
 
         private RegulatoryReportTypeValues() {
         }
@@ -10478,6 +10547,12 @@ public class FIXLatestEnumerations {
         public static final int Accepted               = 3;
         public static final int Declined               = 4;
         public static final int Cancelled              = 5;
+        public static final int Rejected               = 6;
+        public static final int CancelPending          = 7;
+        public static final int Approved               = 8;
+        public static final int Disapproved            = 9;
+        public static final int DeclinedByIntermediary = 10;
+        public static final int AcceptedByIntermediary = 11;
 
         private TransferStatusValues() {
         }
@@ -10489,12 +10564,18 @@ public class FIXLatestEnumerations {
      */
     public static class TransferRejectReasonValues {
 
-        public static final int Success                  = 0;
-        public static final int InvalidParty             = 1;
-        public static final int UnknownInstrument        = 2;
-        public static final int UnauthorizedToSubmitXfer = 3;
-        public static final int UnknownPosition          = 4;
-        public static final int Other                    = 99;
+        public static final int Success                    = 0;
+        public static final int InvalidParty               = 1;
+        public static final int UnknownInstrument          = 2;
+        public static final int UnauthorizedToSubmitXfer   = 3;
+        public static final int InsufficientPosition       = 4;
+        public static final int Other                      = 99;
+        public static final int InvalidPrice               = 5;
+        public static final int FundingIssue               = 6;
+        public static final int PositionRiskLimitViolation = 7;
+        public static final int TransferProhibited         = 8;
+        public static final int InvalidQuantity            = 9;
+        public static final int InvalidTradeDate           = 10;
 
         private TransferRejectReasonValues() {
         }
@@ -10510,6 +10591,27 @@ public class FIXLatestEnumerations {
         public static final int Alleged = 1;
 
         private TransferReportTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for SettlPriceDeterminationMethod(2451).
+     */
+    public static class SettlPriceDeterminationMethodValues {
+
+        public static final int Unknown                = 0;
+        public static final int LastTradePrice         = 1;
+        public static final int LastBidPrice           = 2;
+        public static final int LastOfferPrice         = 3;
+        public static final int MidPrice               = 4;
+        public static final int AverageLastTradePrice  = 5;
+        public static final int AverageLastTradePeriod = 6;
+        public static final int UnderlyingPrice        = 7;
+        public static final int CalculatedPrice        = 8;
+        public static final int ManualPrice            = 9;
+
+        private SettlPriceDeterminationMethodValues() {
         }
 
     }
@@ -11195,6 +11297,14 @@ public class FIXLatestEnumerations {
         public static final int ExceptionDueToTradeExecutedWithNonReportingParty = 14;
         public static final int ExceptionDueToIntraFirmOrder                     = 15;
         public static final int ReportedOutsideReportingHours                    = 16;
+        public static final int NoPublicPxDueToPreTradeWaiver                    = 17;
+        public static final int DeferralDueToMediumLiquidInstrument              = 18;
+        public static final int DeferralDueToMediumIlliquidInstrument            = 19;
+        public static final int DeferralDueToLargeLiquidInstrument               = 20;
+        public static final int DeferralDueToLargeIlliquidInstrument             = 21;
+        public static final int DeferralDueToVeryLargeLiquidInstrument           = 22;
+        public static final int DeferralDueToVeryLargeIlliquidInstrument         = 23;
+        public static final int DeferralDueToAssetClass                          = 24;
 
         private TrdRegPublicationReasonValues() {
         }
@@ -11328,6 +11438,10 @@ public class FIXLatestEnumerations {
         public static final int AccruedInterestIsFactored  = 0;
         public static final int TaxIsFactored              = 1;
         public static final int BondAmortizationIsFactored = 2;
+        public static final int OriginalPrice              = 3;
+        public static final int CurrentDaySettlementPrice  = 4;
+        public static final int PreviousDaySettlementPrice = 5;
+        public static final int ZeroPrice                  = 6;
 
         private PriceQualifierValues() {
         }
@@ -11803,9 +11917,9 @@ public class FIXLatestEnumerations {
      */
     public static class TransactionAttributeTypeValues {
 
-        public static final int ExclusiveArrangement     = 0;
-        public static final int CollateralReuse          = 1;
-        public static final int CollateralArrangmentType = 2;
+        public static final int ExclusiveArrangement      = 0;
+        public static final int CollateralReuse           = 1;
+        public static final int CollateralArrangementType = 2;
 
         private TransactionAttributeTypeValues() {
         }
@@ -11813,19 +11927,19 @@ public class FIXLatestEnumerations {
     }
 
     /**
-     * Values for RoutingArrangmentIndicator(2883).
+     * Values for RoutingArrangementIndicator(2883).
      *
      * <p>The following fields also use these values:</p>
      * <ul>
-     *   <li>ContraRoutingArrangmentIndicator(2884)</li>
+     *   <li>ContraRoutingArrangementIndicator(2884)</li>
      * </ul>
      */
-    public static class RoutingArrangmentIndicatorValues {
+    public static class RoutingArrangementIndicatorValues {
 
-        public static final int NoRoutingArrangmentInPlace = 0;
-        public static final int RoutingArrangementInPlace  = 1;
+        public static final int NoRoutingArrangementInPlace = 0;
+        public static final int RoutingArrangementInPlace   = 1;
 
-        private RoutingArrangmentIndicatorValues() {
+        private RoutingArrangementIndicatorValues() {
         }
 
     }
@@ -11925,6 +12039,7 @@ public class FIXLatestEnumerations {
      *   <li>PayCollectCurrencyCodeSource(2955)</li>
      *   <li>PostTradePaymentCurrencyCodeSource(2956)</li>
      *   <li>SettlPriceUnitOfMeasureCurrencyCodeSource(2960)</li>
+     *   <li>MarginAmtCurrencyCodeSource(3169)</li>
      * </ul>
      */
     public static class CurrencyCodeSourceValues {
@@ -11937,6 +12052,555 @@ public class FIXLatestEnumerations {
         public static final String DigitalTokenIdentifier              = "Y";
 
         private CurrencyCodeSourceValues() {
+        }
+
+    }
+
+    /**
+     * Values for MultiJurisdictionReportingIndicator(2963).
+     */
+    public static class MultiJurisdictionReportingIndicatorValues {
+
+        public static final int NotMultiJrsdctnEligible = 0;
+        public static final int MultiJrsdctnEligible    = 1;
+
+        private MultiJurisdictionReportingIndicatorValues() {
+        }
+
+    }
+
+    /**
+     * Values for SelfMatchPreventionInstruction(2964).
+     */
+    public static class SelfMatchPreventionInstructionValues {
+
+        public static final int CancelAggressive        = 1;
+        public static final int CancelPassive           = 2;
+        public static final int CancelAggressivePassive = 3;
+
+        private SelfMatchPreventionInstructionValues() {
+        }
+
+    }
+
+    /**
+     * Values for SettlStatusRequestStatus(2966).
+     */
+    public static class SettlStatusRequestStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private SettlStatusRequestStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for SettlStatusReportStatus(2973).
+     */
+    public static class SettlStatusReportStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private SettlStatusReportStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for AllocGroupSubQtyType(2980).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>IndividualAllocSubQtyType(3100)</li>
+     * </ul>
+     */
+    public static class AllocGroupSubQtyTypeValues {
+
+        public static final int TradeType                 = 1;
+        public static final int TradePublicationIndicator = 2;
+        public static final int OrderHandlingInstruction  = 3;
+
+        private AllocGroupSubQtyTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for MetricsCalculationPriceSource(2993).
+     */
+    public static class MetricsCalculationPriceSourceValues {
+
+        public static final int Realtime = 1;
+        public static final int EndOfDay = 2;
+
+        private MetricsCalculationPriceSourceValues() {
+        }
+
+    }
+
+    /**
+     * Values for AssetValuationModel(2994).
+     */
+    public static class AssetValuationModelValues {
+
+        public static final int BlackScholes = 1;
+        public static final int Whaley       = 2;
+        public static final int Bachelier    = 3;
+        public static final int Kirk         = 4;
+        public static final int Curran       = 5;
+        public static final int Black76      = 6;
+        public static final int Binomial     = 7;
+        public static final int OtherModel   = 99;
+
+        private AssetValuationModelValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateRequestTransType(3016).
+     */
+    public static class AlgoCertificateRequestTransTypeValues {
+
+        public static final int New     = 0;
+        public static final int Cancel  = 1;
+        public static final int Replace = 2;
+
+        private AlgoCertificateRequestTransTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateRequestStatus(3017).
+     */
+    public static class AlgoCertificateRequestStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private AlgoCertificateRequestStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateReportTransType(3020).
+     */
+    public static class AlgoCertificateReportTransTypeValues {
+
+        public static final int New     = 0;
+        public static final int Cancel  = 1;
+        public static final int Replace = 2;
+
+        private AlgoCertificateReportTransTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateReportStatus(3021).
+     */
+    public static class AlgoCertificateReportStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private AlgoCertificateReportStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateStatus(3022).
+     */
+    public static class AlgoCertificateStatusValues {
+
+        public static final int Draft      = 0;
+        public static final int Approved   = 1;
+        public static final int Submitted  = 2;
+        public static final int Registered = 3;
+        public static final int Cancelled  = 4;
+
+        private AlgoCertificateStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestThresholdType(3058).
+     */
+    public static class TestThresholdTypeValues {
+
+        public static final int Under = 0;
+        public static final int Over  = 1;
+
+        private TestThresholdTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestSuiteRequestTransType(3064).
+     */
+    public static class TestSuiteRequestTransTypeValues {
+
+        public static final int New    = 0;
+        public static final int Cancel = 1;
+
+        private TestSuiteRequestTransTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestSuiteRequestStatus(3065).
+     */
+    public static class TestSuiteRequestStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private TestSuiteRequestStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestActionType(3067).
+     */
+    public static class TestActionTypeValues {
+
+        public static final int Start = 0;
+        public static final int Stop  = 1;
+        public static final int State = 2;
+
+        private TestActionTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestActionRequestStatus(3068).
+     */
+    public static class TestActionRequestStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private TestActionRequestStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestSuiteActivityState(3069).
+     */
+    public static class TestSuiteActivityStateValues {
+
+        public static final int Scheduled = 0;
+        public static final int Running   = 1;
+        public static final int Completed = 2;
+        public static final int Cancelled = 3;
+
+        private TestSuiteActivityStateValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestSuiteStatus(3070).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>TestScenarioStatus(3030)</li>
+     *   <li>TestMeasureResult(3057)</li>
+     * </ul>
+     */
+    public static class TestSuiteStatusValues {
+
+        public static final int Undefined = 0;
+        public static final int Pass      = 1;
+        public static final int Fail      = 2;
+        public static final int Warning   = 3;
+
+        private TestSuiteStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for FXBenchmark(3073).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegFXBenchmark(3122)</li>
+     * </ul>
+     */
+    public static class FXBenchmarkValues {
+
+        public static final int Bloomberg                      = 1;
+        public static final int CentralBank                    = 2;
+        public static final int WMR                            = 3;
+        public static final int MitsubishiUFJ                  = 4;
+        public static final int LondonBullionMarketAssociation = 5;
+        public static final int LondonMetalExchange            = 6;
+        public static final int Other                          = 99;
+
+        private FXBenchmarkValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateRequestType(3077).
+     */
+    public static class AlgoCertificateRequestTypeValues {
+
+        public static final int CertificateInformation  = 0;
+        public static final int GenerateCertificate     = 1;
+        public static final int ChangeCertificateStatus = 2;
+        public static final int ForwardCertificate      = 3;
+
+        private AlgoCertificateRequestTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for AlgoCertificateReportType(3078).
+     */
+    public static class AlgoCertificateReportTypeValues {
+
+        public static final int CertificateInformation  = 0;
+        public static final int CertificateStateChanged = 1;
+        public static final int CertificateRevoked      = 2;
+
+        private AlgoCertificateReportTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TestGatewayDetailType(3094).
+     */
+    public static class TestGatewayDetailTypeValues {
+
+        public static final int MarketDataGatewayIPAddress        = 0;
+        public static final int MarketDataGatewayPortNumber       = 1;
+        public static final int MarketDataGatewayDataFormat       = 2;
+        public static final int MarketDataGatewayFormatVersion    = 3;
+        public static final int MarketDataGatewayRoutingIPAddress = 4;
+        public static final int OrderEntryGatewayIPAddress        = 5;
+        public static final int OrderEntryGatewayPortNumber       = 6;
+        public static final int OrderEntryGatewayDataFormat       = 7;
+        public static final int OrderEntryGatewayFormatVersion    = 8;
+        public static final int OrderEntryGatewayRoutingIPAddress = 9;
+
+        private TestGatewayDetailTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for MDQualityIndicator(3105).
+     */
+    public static class MDQualityIndicatorValues {
+
+        public static final int NoQualityIssue = 0;
+        public static final int QualityIssue   = 1;
+
+        private MDQualityIndicatorValues() {
+        }
+
+    }
+
+    /**
+     * Values for MDEntryStatus(3106).
+     */
+    public static class MDEntryStatusValues {
+
+        public static final int Accepted           = 0;
+        public static final int AcceptedWithErrors = 1;
+        public static final int Rejected           = 2;
+
+        private MDEntryStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for ReportStatus(3113).
+     */
+    public static class ReportStatusValues {
+
+        public static final int Received           = 0;
+        public static final int Accepted           = 1;
+        public static final int Rejected           = 2;
+        public static final int AcceptedWithErrors = 3;
+
+        private ReportStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for TradingServiceType(3135).
+     */
+    public static class TradingServiceTypeValues {
+
+        public static final int Unknown            = 0;
+        public static final int Trading            = 1;
+        public static final int MarketData         = 2;
+        public static final int ReferenceData      = 3;
+        public static final int PostTrade          = 4;
+        public static final int GUI                = 5;
+        public static final int TradeReporting     = 6;
+        public static final int ReportDistribution = 7;
+        public static final int Other              = 99;
+
+        private TradingServiceTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for OutageReason(3137).
+     */
+    public static class OutageReasonValues {
+
+        public static final int Unknown         = 0;
+        public static final int PowerOutage     = 1;
+        public static final int HardwareError   = 2;
+        public static final int SoftwareError   = 3;
+        public static final int NetworkError    = 4;
+        public static final int ThirdPartyIssue = 5;
+        public static final int Other           = 99;
+
+        private OutageReasonValues() {
+        }
+
+    }
+
+    /**
+     * Values for HaltActionType(3138).
+     */
+    public static class HaltActionTypeValues {
+
+        public static final int OrderQuoteCancellation = 0;
+        public static final int OrderQuoteSuspension   = 1;
+        public static final int ExecutionHalted        = 2;
+
+        private HaltActionTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TransferSubScope(3142).
+     */
+    public static class TransferSubScopeValues {
+
+        public static final int EntirePortfolio  = 0;
+        public static final int PartialPortfolio = 1;
+
+        private TransferSubScopeValues() {
+        }
+
+    }
+
+    /**
+     * Values for TradeDateQualifier(3143).
+     */
+    public static class TradeDateQualifierValues {
+
+        public static final int OriginalTradeDate    = 0;
+        public static final int TransferDate         = 1;
+        public static final int TransferDateMinusOne = 2;
+        public static final int OtherDate            = 3;
+
+        private TradeDateQualifierValues() {
+        }
+
+    }
+
+    /**
+     * Values for TransferAttributeType(3147).
+     */
+    public static class TransferAttributeTypeValues {
+
+        public static final int ChangeInBeneficialOwnership = 0;
+        public static final int ChangeInOpenInterest        = 1;
+
+        private TransferAttributeTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for ParameterSetType(3152).
+     */
+    public static class ParameterSetTypeValues {
+
+        public static final int StrategyParameters     = 0;
+        public static final int TestSuiteParameters    = 1;
+        public static final int TestScenarioParameters = 2;
+        public static final int TestStepParameters     = 3;
+
+        private ParameterSetTypeValues() {
+        }
+
+    }
+
+    /**
+     * Values for ParameterSetRequestStatus(3155).
+     */
+    public static class ParameterSetRequestStatusValues {
+
+        public static final int Received = 0;
+        public static final int Accepted = 1;
+        public static final int Rejected = 2;
+
+        private ParameterSetRequestStatusValues() {
+        }
+
+    }
+
+    /**
+     * Values for StrategyIndicator(3161).
+     */
+    public static class StrategyIndicatorValues {
+
+        public static final int OptionalStrategyDataParameter = 0;
+        public static final int RequiredStrategyDataParameter = 1;
+
+        private StrategyIndicatorValues() {
+        }
+
+    }
+
+    /**
+     * Values for OrderSubStatus(3168).
+     */
+    public static class OrderSubStatusValues {
+
+        public static final int PendingApproval                 = 0;
+        public static final int Approved                        = 1;
+        public static final int PreliminaryPrice                = 2;
+        public static final int CalculatedPreliminaryPrice      = 3;
+        public static final int CalculatedFinalPrice            = 4;
+        public static final int CalculatedFinalPriceorrectedNAV = 5;
+
+        private OrderSubStatusValues() {
         }
 
     }
