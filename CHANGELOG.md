@@ -4,6 +4,14 @@
 
 See the [upgrade instructions](UPGRADE-2.1.0.md).
 
+- Document secondary fields for FIX 5.0, FIX 5.0 SP1, and FIX 5.0 SP2 (Jussi
+  Virtanen)
+
+  For example, UnderlyingSecurityIDSource(305) in FIX 5.0 uses the same
+  enumeration values as SecurityIDSource(22). These secondary fields have so
+  far been documented only for FIX Latest and FIXT 1.1, but now they're
+  documented also for FIX 5.0, FIX 5.0 SP1, and FIX 5.0 SP2.
+
 - Update FIX Latest support to EP315 (Jussi Virtanen)
 
 - Improve `FIXValue#asInt()` (Jussi Virtanen)
