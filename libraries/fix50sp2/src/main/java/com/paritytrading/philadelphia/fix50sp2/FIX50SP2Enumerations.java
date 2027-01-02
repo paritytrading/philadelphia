@@ -75,6 +75,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ExecInst(18).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>ExecInstValue(1308)</li>
+     *   <li>LegExecInst(1384)</li>
+     * </ul>
      */
     public static class ExecInstValues {
 
@@ -156,6 +162,20 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SecurityIDSource(22).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSecurityIDSource(305)</li>
+     *   <li>SecurityAltIDSource(456)</li>
+     *   <li>UnderlyingSecurityAltIDSource(459)</li>
+     *   <li>LegSecurityIDSource(603)</li>
+     *   <li>LegSecurityAltIDSource(606)</li>
+     *   <li>BenchmarkSecurityIDSource(761)</li>
+     *   <li>PegSecurityIDSource(1096)</li>
+     *   <li>TriggerSecurityIDSource(1105)</li>
+     *   <li>DerivativeSecurityIDSource(1217)</li>
+     *   <li>DerivativeSecurityAltIDSource(1220)</li>
+     * </ul>
      */
     public static class SecurityIDSourceValues {
 
@@ -203,6 +223,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for IOIQty(27).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegIOIQty(682)</li>
+     * </ul>
      */
     public static class IOIQtyValues {
 
@@ -308,6 +333,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for Side(54).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegSide(624)</li>
+     * </ul>
      */
     public static class SideValues {
 
@@ -370,6 +400,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SettlType(63).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegSettlType(587)</li>
+     * </ul>
      */
     public static class SettlTypeValues {
 
@@ -393,6 +428,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SymbolSfx(65).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSymbolSfx(312)</li>
+     *   <li>LegSymbolSfx(601)</li>
+     *   <li>DerivativeSymbolSfx(1215)</li>
+     * </ul>
      */
     public static class SymbolSfxValues {
 
@@ -424,6 +466,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PositionEffect(77).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegPositionEffect(564)</li>
+     * </ul>
      */
     public static class PositionEffectValues {
 
@@ -478,6 +525,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for AllocRejCode(88).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>IndividualAllocRejCode(776)</li>
+     * </ul>
      */
     public static class AllocRejCodeValues {
 
@@ -588,6 +640,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for IOIQualifier(104).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>QuoteQualifier(695)</li>
+     * </ul>
      */
     public static class IOIQualifierValues {
 
@@ -750,6 +807,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SecurityType(167).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSecurityType(310)</li>
+     *   <li>LegSecurityType(609)</li>
+     *   <li>DerivativeSecurityType(1249)</li>
+     * </ul>
      */
     public static class SecurityTypeValues {
 
@@ -923,6 +987,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PutOrCall(201).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativePutOrCall(1323)</li>
+     * </ul>
      */
     public static class PutOrCallValues {
 
@@ -936,6 +1005,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for CoveredOrUncovered(203).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegCoveredOrUncovered(565)</li>
+     * </ul>
      */
     public static class CoveredOrUncoveredValues {
 
@@ -978,6 +1052,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for BenchmarkCurveName(221).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegBenchmarkCurveName(677)</li>
+     * </ul>
      */
     public static class BenchmarkCurveNameValues {
 
@@ -1001,6 +1080,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for StipulationType(233).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegStipulationType(688)</li>
+     *   <li>UnderlyingStipType(888)</li>
+     * </ul>
      */
     public static class StipulationTypeValues {
 
@@ -1556,6 +1641,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for QuoteRejectReason(300).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>QuoteEntryRejectReason(368)</li>
+     * </ul>
      */
     public static class QuoteRejectReasonValues {
 
@@ -2019,6 +2109,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PriceType(423).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>BenchmarkPriceType(663)</li>
+     *   <li>LegPriceType(686)</li>
+     *   <li>YieldRedemptionPriceType(698)</li>
+     * </ul>
      */
     public static class PriceTypeValues {
 
@@ -2154,6 +2251,20 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PartyIDSource(447).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>NestedPartyIDSource(525)</li>
+     *   <li>Nested2PartyIDSource(758)</li>
+     *   <li>SettlPartyIDSource(783)</li>
+     *   <li>Nested3PartyIDSource(950)</li>
+     *   <li>InstrumentPartyIDSource(1050)</li>
+     *   <li>UnderlyingInstrumentPartyIDSource(1060)</li>
+     *   <li>RootPartyIDSource(1118)</li>
+     *   <li>DerivativeInstrumentPartyIDSource(1294)</li>
+     *   <li>Nested4PartyIDSource(1416)</li>
+     *   <li>TargetPartyIDSource(1463)</li>
+     * </ul>
      */
     public static class PartyIDSourceValues {
 
@@ -2183,6 +2294,21 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PartyRole(452).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>NestedPartyRole(538)</li>
+     *   <li>Nested2PartyRole(759)</li>
+     *   <li>SettlPartyRole(784)</li>
+     *   <li>Nested3PartyRole(951)</li>
+     *   <li>InstrumentPartyRole(1051)</li>
+     *   <li>UnderlyingInstrumentPartyRole(1061)</li>
+     *   <li>RootPartyRole(1119)</li>
+     *   <li>DerivativeInstrumentPartyRole(1295)</li>
+     *   <li>TrdRepPartyRole(1388)</li>
+     *   <li>Nested4PartyRole(1417)</li>
+     *   <li>TargetPartyRole(1464)</li>
+     * </ul>
      */
     public static class PartyRoleValues {
 
@@ -2278,6 +2404,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for Product(460).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingProduct(462)</li>
+     *   <li>LegProduct(607)</li>
+     *   <li>DerivativeProduct(1246)</li>
+     * </ul>
      */
     public static class ProductValues {
 
@@ -3161,6 +3294,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for AcctIDSource(660).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>AllocAcctIDSource(661)</li>
+     * </ul>
      */
     public static class AcctIDSourceValues {
 
@@ -3511,6 +3649,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SettlPriceType(731).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSettlPriceType(733)</li>
+     * </ul>
      */
     public static class SettlPriceTypeValues {
 
@@ -3615,6 +3758,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for TrdRegTimestampType(770).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SideTrdRegTimestampType(1013)</li>
+     * </ul>
      */
     public static class TrdRegTimestampTypeValues {
 
@@ -3787,6 +3935,19 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PartySubIDType(803).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SettlPartySubIDType(786)</li>
+     *   <li>NestedPartySubIDType(805)</li>
+     *   <li>Nested2PartySubIDType(807)</li>
+     *   <li>Nested3PartySubIDType(954)</li>
+     *   <li>InstrumentPartySubIDType(1054)</li>
+     *   <li>UnderlyingInstrumentPartySubIDType(1064)</li>
+     *   <li>RootPartySubIDType(1122)</li>
+     *   <li>DerivativeInstrumentPartySubIDType(1298)</li>
+     *   <li>Nested4PartySubIDType(1411)</li>
+     * </ul>
      */
     public static class PartySubIDTypeValues {
 
@@ -3923,6 +4084,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for TrdType(828).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SecondaryTrdType(855)</li>
+     * </ul>
      */
     public static class TrdTypeValues {
 
@@ -3989,6 +4155,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for TrdSubType(829).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SideTrdSubTyp(1008)</li>
+     * </ul>
      */
     public static class TrdSubTypeValues {
 
@@ -4192,6 +4363,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for LastLiquidityInd(851).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>FillLiquidityInd(1443)</li>
+     *   <li>SideLiquidityInd(1444)</li>
+     * </ul>
      */
     public static class LastLiquidityIndValues {
 
@@ -4278,6 +4455,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for EventType(865).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeEventType(1287)</li>
+     * </ul>
      */
     public static class EventTypeValues {
 
@@ -4309,6 +4491,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for InstrAttribType(871).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>NestedInstrAttribType(1210)</li>
+     *   <li>DerivativeInstrAttribType(1313)</li>
+     * </ul>
      */
     public static class InstrAttribTypeValues {
 
@@ -4693,6 +4881,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SecurityStatus(965).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeSecurityStatus(1256)</li>
+     * </ul>
      */
     public static class SecurityStatusValues {
 
@@ -4733,6 +4926,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SecurityUpdateAction(980).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>ListUpdateAction(1324)</li>
+     *   <li>TradSesUpdateAction(1327)</li>
+     * </ul>
      */
     public static class SecurityUpdateActionValues {
 
@@ -4776,6 +4975,17 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for UnitOfMeasure(996).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingUnitOfMeasure(998)</li>
+     *   <li>LegUnitOfMeasure(999)</li>
+     *   <li>PriceUnitOfMeasure(1191)</li>
+     *   <li>DerivativeUnitOfMeasure(1269)</li>
+     *   <li>DerivativePriceUnitOfMeasure(1315)</li>
+     *   <li>LegPriceUnitOfMeasure(1421)</li>
+     *   <li>UnderlyingPriceUnitOfMeasure(1424)</li>
+     * </ul>
      */
     public static class UnitOfMeasureValues {
 
@@ -4800,6 +5010,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for TimeUnit(997).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingTimeUnit(1000)</li>
+     *   <li>LegTimeUnit(1001)</li>
+     *   <li>DerivativeTimeUnit(1271)</li>
+     * </ul>
      */
     public static class TimeUnitValues {
 
@@ -5058,6 +5275,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for InstrmtAssignmentMethod(1049).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeInstrmtAssignmentMethod(1255)</li>
+     * </ul>
      */
     public static class InstrmtAssignmentMethodValues {
 
@@ -5287,6 +5509,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for TradeHandlingInstr(1123).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>OrigTradeHandlingInstr(1124)</li>
+     * </ul>
      */
     public static class TradeHandlingInstrValues {
 
@@ -5304,6 +5531,12 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ApplVerID(1128).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>RefApplVerID(1130)</li>
+     *   <li>DefaultApplVerID(1137)</li>
+     * </ul>
      */
     public static class ApplVerIDValues {
 
@@ -5479,6 +5712,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for SettlMethod(1193).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeSettlMethod(1317)</li>
+     * </ul>
      */
     public static class SettlMethodValues {
 
@@ -5492,6 +5730,14 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ExerciseStyle(1194).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeExerciseStyle(1299)</li>
+     *   <li>StrikeExerciseStyle(1304)</li>
+     *   <li>UnderlyingExerciseStyle(1419)</li>
+     *   <li>LegExerciseStyle(1420)</li>
+     * </ul>
      */
     public static class ExerciseStyleValues {
 
@@ -5506,6 +5752,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PriceQuoteMethod(1196).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativePriceQuoteMethod(1318)</li>
+     * </ul>
      */
     public static class PriceQuoteMethodValues {
 
@@ -5521,6 +5772,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ValuationMethod(1197).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeValuationMethod(1319)</li>
+     * </ul>
      */
     public static class ValuationMethodValues {
 
@@ -5537,6 +5793,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ListMethod(1198).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>DerivativeListMethod(1320)</li>
+     * </ul>
      */
     public static class ListMethodValues {
 
@@ -5595,6 +5856,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for PriceLimitType(1306).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SecondaryPriceLimitType(1305)</li>
+     * </ul>
      */
     public static class PriceLimitTypeValues {
 
@@ -5950,6 +6216,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for ContractMultiplierUnit(1435).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegContractMultiplierUnit(1436)</li>
+     *   <li>UnderlyingContractMultiplierUnit(1437)</li>
+     *   <li>DerivativeContractMultiplierUnit(1438)</li>
+     * </ul>
      */
     public static class ContractMultiplierUnitValues {
 
@@ -5964,6 +6237,13 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for FlowScheduleType(1439).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegFlowScheduleType(1440)</li>
+     *   <li>UnderlyingFlowScheduleType(1441)</li>
+     *   <li>DerivativeFlowScheduleType(1442)</li>
+     * </ul>
      */
     public static class FlowScheduleTypeValues {
 
@@ -6008,6 +6288,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for RestructuringType(1449).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingRestructuringType(1453)</li>
+     * </ul>
      */
     public static class RestructuringTypeValues {
 
@@ -6023,6 +6308,11 @@ public class FIX50SP2Enumerations {
 
     /**
      * Values for Seniority(1450).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSeniority(1454)</li>
+     * </ul>
      */
     public static class SeniorityValues {
 
