@@ -41,7 +41,9 @@ def read_enumerations(dirname: str) -> list[model.Enumeration]:
     enums = _read_enums(dirname)
     enums_by_tag = {tag: list(enums) for tag, enums in itertools.groupby(enums, lambda enum: enum.tag)}
     tags = set(fields_by_tag.keys()).intersection(enums_by_tag.keys())
-    return sorted([_make_enumeration(fields_by_tag[tag], enums_by_tag[tag]) for tag in tags if _has_values(fields_by_tag[tag])],
+    secondary_fields = [field for field in fields if field.tag not in enums_by_tag]
+    return sorted([_make_enumeration(fields_by_tag[tag], _find_secondary_fields(secondary_fields, tag), enums_by_tag[tag])
+                   for tag in tags if _has_values(fields_by_tag[tag])],
                   key=lambda enumeration: int(enumeration.primary_field.tag))
 
 
@@ -58,16 +60,23 @@ class _Field:
     tag: str
     name: str
     type_: str
+    enum_datatype: str
 
 
 def _make_field(field: _Field) -> model.Field:
     return model.Field(tag=field.tag, name=field.name)
 
 
-def _make_enumeration(field: _Field, enums: list[_Enum]) -> model.Enumeration:
+def _find_secondary_fields(fields: list[_Field], tag: str) -> list[_Field]:
+    return sorted([field for field in fields if field.enum_datatype == tag],
+                  key=lambda field: int(field.tag))
+
+
+def _make_enumeration(primary_field: _Field, secondary_fields: list[_Field], enums: list[_Enum]) -> model.Enumeration:
     values = _make_values(enums)
-    type_ = _make_type(field.type_, values)
-    return model.Enumeration(primary_field=_make_field(field), secondary_fields=[],
+    type_ = _make_type(primary_field.type_, values)
+    return model.Enumeration(primary_field=_make_field(primary_field),
+            secondary_fields=[_make_field(field) for field in secondary_fields],
             type_=type_, values=values)
 
 
@@ -103,7 +112,8 @@ def _read_fields(dirname: str) -> list[_Field]:
         tag = _find(elem, 'Tag')
         name = _find(elem, 'Name')
         type_ = _find(elem, 'Type')
-        return _Field(tag, name, type_)
+        enum_datatype = _find(elem, 'EnumDatatype')
+        return _Field(tag, name, type_, enum_datatype)
     filename = _fields_path(dirname)
     tree = etree.parse(filename)
     return [field(elem) for elem in tree.findall('Field')]
