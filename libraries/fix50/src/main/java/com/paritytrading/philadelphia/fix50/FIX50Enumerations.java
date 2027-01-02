@@ -147,6 +147,18 @@ public class FIX50Enumerations {
 
     /**
      * Values for SecurityIDSource(22).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSecurityIDSource(305)</li>
+     *   <li>SecurityAltIDSource(456)</li>
+     *   <li>UnderlyingSecurityAltIDSource(459)</li>
+     *   <li>LegSecurityIDSource(603)</li>
+     *   <li>LegSecurityAltIDSource(606)</li>
+     *   <li>BenchmarkSecurityIDSource(761)</li>
+     *   <li>PegSecurityIDSource(1096)</li>
+     *   <li>TriggerSecurityIDSource(1105)</li>
+     * </ul>
      */
     public static class SecurityIDSourceValues {
 
@@ -193,6 +205,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for IOIQty(27).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegIOIQty(682)</li>
+     * </ul>
      */
     public static class IOIQtyValues {
 
@@ -298,6 +315,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for Side(54).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegSide(624)</li>
+     * </ul>
      */
     public static class SideValues {
 
@@ -358,6 +380,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for SettlType(63).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegSettlType(587)</li>
+     * </ul>
      */
     public static class SettlTypeValues {
 
@@ -381,6 +408,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for SymbolSfx(65).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSymbolSfx(312)</li>
+     *   <li>LegSymbolSfx(601)</li>
+     * </ul>
      */
     public static class SymbolSfxValues {
 
@@ -412,6 +445,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for PositionEffect(77).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegPositionEffect(564)</li>
+     * </ul>
      */
     public static class PositionEffectValues {
 
@@ -464,6 +502,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for AllocRejCode(88).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>IndividualAllocRejCode(776)</li>
+     * </ul>
      */
     public static class AllocRejCodeValues {
 
@@ -570,6 +613,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for IOIQualifier(104).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>QuoteQualifier(695)</li>
+     * </ul>
      */
     public static class IOIQualifierValues {
 
@@ -732,6 +780,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for SecurityType(167).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSecurityType(310)</li>
+     *   <li>LegSecurityType(609)</li>
+     * </ul>
      */
     public static class SecurityTypeValues {
 
@@ -899,6 +953,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for CoveredOrUncovered(203).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegCoveredOrUncovered(565)</li>
+     * </ul>
      */
     public static class CoveredOrUncoveredValues {
 
@@ -941,6 +1000,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for BenchmarkCurveName(221).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegBenchmarkCurveName(677)</li>
+     * </ul>
      */
     public static class BenchmarkCurveNameValues {
 
@@ -964,6 +1028,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for StipulationType(233).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>LegStipulationType(688)</li>
+     *   <li>UnderlyingStipType(888)</li>
+     * </ul>
      */
     public static class StipulationTypeValues {
 
@@ -1900,6 +1970,13 @@ public class FIX50Enumerations {
 
     /**
      * Values for PriceType(423).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>BenchmarkPriceType(663)</li>
+     *   <li>LegPriceType(686)</li>
+     *   <li>YieldRedemptionPriceType(698)</li>
+     * </ul>
      */
     public static class PriceTypeValues {
 
@@ -2035,6 +2112,17 @@ public class FIX50Enumerations {
 
     /**
      * Values for PartyIDSource(447).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>NestedPartyIDSource(525)</li>
+     *   <li>Nested2PartyIDSource(758)</li>
+     *   <li>SettlPartyIDSource(783)</li>
+     *   <li>Nested3PartyIDSource(950)</li>
+     *   <li>InstrumentPartyIDSource(1050)</li>
+     *   <li>UndlyInstrumentPartyIDSource(1060)</li>
+     *   <li>RootPartyIDSource(1118)</li>
+     * </ul>
      */
     public static class PartyIDSourceValues {
 
@@ -2064,6 +2152,17 @@ public class FIX50Enumerations {
 
     /**
      * Values for PartyRole(452).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>NestedPartyRole(538)</li>
+     *   <li>Nested2PartyRole(759)</li>
+     *   <li>SettlPartyRole(784)</li>
+     *   <li>Nested3PartyRole(951)</li>
+     *   <li>InstrumentPartyRole(1051)</li>
+     *   <li>UndlyInstrumentPartyRole(1061)</li>
+     *   <li>RootPartyRole(1119)</li>
+     * </ul>
      */
     public static class PartyRoleValues {
 
@@ -2152,6 +2251,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for Product(460).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingProduct(462)</li>
+     *   <li>LegProduct(607)</li>
+     * </ul>
      */
     public static class ProductValues {
 
@@ -2999,6 +3104,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for AcctIDSource(660).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>AllocAcctIDSource(661)</li>
+     * </ul>
      */
     public static class AcctIDSourceValues {
 
@@ -3333,6 +3443,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for SettlPriceType(731).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingSettlPriceType(733)</li>
+     * </ul>
      */
     public static class SettlPriceTypeValues {
 
@@ -3608,6 +3723,17 @@ public class FIX50Enumerations {
 
     /**
      * Values for PartySubIDType(803).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>SettlPartySubIDType(786)</li>
+     *   <li>NestedPartySubIDType(805)</li>
+     *   <li>Nested2PartySubIDType(807)</li>
+     *   <li>Nested3PartySubIDType(954)</li>
+     *   <li>InstrumentPartySubIDType(1054)</li>
+     *   <li>UndlyInstrumentPartySubIDType(1064)</li>
+     *   <li>RootPartySubIDType(1122)</li>
+     * </ul>
      */
     public static class PartySubIDTypeValues {
 
@@ -4552,6 +4678,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for UnitofMeasure(996).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingUnitofMeasure(998)</li>
+     *   <li>LegUnitofMeasure(999)</li>
+     * </ul>
      */
     public static class UnitofMeasureValues {
 
@@ -4575,6 +4707,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for TimeUnit(997).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>UnderlyingTimeUnit(1000)</li>
+     *   <li>LegTimeUnit(1001)</li>
+     * </ul>
      */
     public static class TimeUnitValues {
 
@@ -5045,6 +5183,11 @@ public class FIX50Enumerations {
 
     /**
      * Values for TradeHandlingInstr(1123).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>OrigTradeHandlingInstr(1124)</li>
+     * </ul>
      */
     public static class TradeHandlingInstrValues {
 
@@ -5061,6 +5204,12 @@ public class FIX50Enumerations {
 
     /**
      * Values for ApplVerID(1128).
+     *
+     * <p>The following fields also use these values:</p>
+     * <ul>
+     *   <li>RefApplVerID(1130)</li>
+     *   <li>DefaultApplVerID(1137)</li>
+     * </ul>
      */
     public static class ApplVerIDValues {
 
