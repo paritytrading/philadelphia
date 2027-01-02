@@ -21,7 +21,7 @@
 #
 #   https://www.fixtrading.org/standards/fix-repository/
 #
-# This script uses Philadelphia Code Generator and requires Python 3.10 or
+# This script uses Philadelphia Code Generator and requires Python 3.11 or
 # newer and uv.
 #
 # As this repository already contains the generated FIX protocol versions, you
